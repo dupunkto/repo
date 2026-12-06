@@ -8,3 +8,4 @@ bin/quiet quiet
 bin/swallow swallow
 bin/dotenv dotenv
 bin/mkpriv mkpriv
+bin/memo memo

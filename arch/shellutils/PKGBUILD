@@ -27,4 +27,5 @@ package() {
   install -Dm755 bin/swallow   "$pkgdir/usr/bin/swallow"
   install -Dm755 bin/dotenv    "$pkgdir/usr/bin/dotenv"
   install -Dm755 bin/mkpriv    "$pkgdir/usr/bin/mkpriv"
+  install -Dm755 bin/memo      "$pkgdir/usr/bin/memo"
 }

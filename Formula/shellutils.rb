@@ -21,5 +21,6 @@ class Shellutils < Formula
     bin.install "bin/swallow"
     bin.install "bin/dotenv"
     bin.install "bin/mkpriv"
+    bin.install "bin/memo"
   end
 end
