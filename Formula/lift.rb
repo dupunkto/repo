@@ -10,6 +10,7 @@ class Lift < Formula
 
   license "Unlicense"
 
+  depends_on "bash"
   depends_on "shellutils"
   depends_on "yq"
   depends_on "docker"

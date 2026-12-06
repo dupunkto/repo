@@ -12,14 +12,15 @@ KEYWORDS=""
 
 RDEPEND="
 	app-containers/docker
-	app-misc/yq
+	app-containers/docker-cli
+	app-misc/yq-go[yq-symlink]
 	dev-vcs/git
 	net-misc/rsync
 	sys-apps/shellutils
 	virtual/openssh
 	|| (
-		net-dns/bind-tools
-		net-dns/ldns-utils
+		net-dns/bind
+		net-libs/ldns
 	)
 "
 

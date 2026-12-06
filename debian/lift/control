@@ -2,7 +2,7 @@ Package: lift
 Version: 0.0.0
 Architecture: all
 Maintainer: Robin Boers <robin@dupunkto.org>
-Depends: bash, shellutils, yq, docker.io | docker-ce, openssh-client, rsync, git, bind9-dnsutils | dnsutils | ldnsutils, bsdextrautils
+Depends: bash, shellutils, yq-go, docker.io | docker-ce, openssh-client, rsync, git, bind9-dnsutils | ldnsutils, bsdextrautils
 Section: utils
 Priority: optional
 Description: Remote deployment manager for containers and static files
