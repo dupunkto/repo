@@ -1,7 +1,7 @@
 # Maintainer: Robin Boers <robin@dupunkto.org>
 pkgname=sec
 pkgdesc='Password manager written in Bash'
-pkgver=r647.5e39891
+pkgver=r723.081574c
 pkgrel=1
 arch=('any')
 url='https://geheimesite.nl'

@@ -1,7 +1,7 @@
 # Maintainer: Robin Boers <robin@dupunkto.org>
 pkgname=cipher
 pkgdesc='Securely send passphrases and API keys'
-pkgver=r29.76d7a8e
+pkgver=r30.0d97b6d
 pkgrel=1
 arch=('any')
 url='https://git.dupunkto.org/~dupunkto/cipher'

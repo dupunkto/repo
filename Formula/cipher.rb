@@ -2,9 +2,9 @@ class Cipher < Formula
   desc "Zero-knowledge secret sharing CLI"
   homepage "https://git.dupunkto.org/~dupunkto/cipher"
 
-  url "https://repo.dupunkto.org/cipher-r29.76d7a8e.tar.gz"
-  version "r29.76d7a8e"
-  sha256 "3995ad811d571fdca15a5892d51147e8de0695c2b7397e02f577194f9b8632e4"
+  url "https://repo.dupunkto.org/cipher-r30.0d97b6d.tar.gz"
+  version "r30.0d97b6d"
+  sha256 "a4026310d879ca94d10794f8de2fb8db928daa49acc0b59dd0b5931ffa30d1b1"
 
   license "Unlicense"
 
