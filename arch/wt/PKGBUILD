@@ -1,7 +1,7 @@
 # Maintainer: Robin Boers <robin@dupunkto.org>
 pkgname=wt
 pkgdesc='Git worktree manager'
-pkgver=r725.5aabbf0
+pkgver=r728.d60d575
 pkgrel=1
 arch=('any')
 url='https://geheimesite.nl'
