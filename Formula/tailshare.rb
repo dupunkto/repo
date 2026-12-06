@@ -2,9 +2,9 @@ class Tailshare < Formula
   desc "Easily share files or directories over Tailscale"
   homepage "https://geheimesite.nl"
 
-  url "https://repo.dupunkto.org/dotfiles-r723.081574c.tar.gz"
-  sha256 "a7e7bf9ae356386607d4b3bba409c36d16e9e6855464520111c925d25db6ae66"
-  version "r723.081574c"
+  url "https://repo.dupunkto.org/dotfiles-r724.0506e04.tar.gz"
+  sha256 "e11358d0d024fd81909b30a011ce1b7c03ed0f4b0de704e945cc8c94f29045c8"
+  version "r724.0506e04"
 
   head "https://git.dupunkto.org/meta/dotfiles.git", branch: "master"
 
