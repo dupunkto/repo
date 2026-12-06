@@ -15,6 +15,7 @@ class Shellutils < Formula
     bin.install "bin/has"
     bin.install "bin/prompt"
     bin.install "bin/err"
+    bin.install "bin/warn"
     bin.install "bin/try"
     bin.install "bin/quiet"
     bin.install "bin/swallow"

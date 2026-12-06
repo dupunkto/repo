@@ -7,4 +7,4 @@ Section: utils
 Priority: optional
 Description: POSIX shell utilities
  Small POSIX sh utilities.
- required, has, prompt, err, try, quiet, swallow, dotenv, mkpriv.
+ required, has, prompt, err, warn, try, quiet, swallow, dotenv, mkpriv.

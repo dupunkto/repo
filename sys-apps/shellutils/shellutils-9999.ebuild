@@ -11,5 +11,5 @@ SLOT="0"
 KEYWORDS=""
 
 src_install() {
-	dobin bin/required bin/has bin/prompt bin/err bin/try bin/quiet bin/swallow bin/dotenv bin/mkpriv
+	dobin bin/required bin/has bin/prompt bin/err bin/warn bin/try bin/quiet bin/swallow bin/dotenv bin/mkpriv
 }
