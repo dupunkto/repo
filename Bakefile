@@ -258,15 +258,13 @@ release:debian() {
   rm -rf "$DIST/debian/staging"
 
   STABLE="$DIST/debian/dists/stable"
-  REL="main/binary-all/Packages.gz"
+  INDEX="main/binary-all/Packages"
 
-  mkdir -p "$(dirname "$STABLE/$REL")"
+  mkdir -p "$(dirname "$STABLE/$INDEX")"
 
-  (cd "$DIST/debian" && dpkg-scanpackages pool/) | gzip -9 > "$STABLE/$REL"
+  (cd "$DIST/debian" && dpkg-scanpackages pool/) > "$STABLE/$INDEX"
 
-  SIZE=$(wc -c < "$STABLE/$REL")
-  MD5=$(openssl dgst -md5 "$STABLE/$REL" | awk '{print $2}')
-  SHA256=$(openssl dgst -sha256 "$STABLE/$REL" | awk '{print $2}')
+  gzip -9kf "$STABLE/$INDEX"
 
   cat > "$STABLE/Release" <<EOF
 Origin: dupunkto
@@ -277,8 +275,17 @@ Architectures: all
 Components: main
 Date: $(date -u '+%a, %d %b %Y %H:%M:%S UTC')
 MD5Sum:
- $MD5 $SIZE $REL
+$(p:checksums md5 "$STABLE" "$INDEX" "$INDEX.gz")
 SHA256:
- $SHA256 $SIZE $REL
+$(p:checksums sha256 "$STABLE" "$INDEX" "$INDEX.gz")
 EOF
+}
+
+p:checksums() {
+  for FILE in "${@:3}"; do
+    printf ' %s %s %s\n' \
+      "$(openssl dgst -"$1" "$2/$FILE" | awk '{print $2}')" \
+      "$(wc -c < "$2/$FILE")" \
+      "$FILE"
+  done
 }
