@@ -11,10 +11,16 @@ SLOT="0"
 KEYWORDS=""
 
 RDEPEND="
+	app-containers/docker
 	app-misc/yq
+	dev-vcs/git
 	net-misc/rsync
 	sys-apps/shellutils
 	virtual/openssh
+	|| (
+		net-dns/bind-tools
+		net-dns/ldns-utils
+	)
 "
 
 src_install() {

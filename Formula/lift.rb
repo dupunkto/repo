@@ -12,6 +12,7 @@ class Lift < Formula
 
   depends_on "shellutils"
   depends_on "yq"
+  depends_on "docker"
 
   def install
     bin.install "bin/lift"
