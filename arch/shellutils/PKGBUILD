@@ -1,7 +1,7 @@
 # Maintainer: Robin Boers <robin@dupunkto.org>
 pkgname=shellutils
 pkgdesc='POSIX shell utility scripts'
-pkgver=r741.9c77445
+pkgver=r743.1f2d64a
 pkgrel=1
 arch=('any')
 url='https://geheimesite.nl'
