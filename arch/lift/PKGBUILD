@@ -1,7 +1,7 @@
 # Maintainer: Robin Boers <robin@dupunkto.org>
 pkgname=lift
 pkgdesc='Remote deployment manager for containers and static files'
-pkgver=r728.d60d575
+pkgver=r741.9c77445
 pkgrel=1
 arch=('any')
 url='https://geheimesite.nl'
